@@ -57,46 +57,46 @@ revealEls.forEach(el => revealObserver.observe(el));
 // Update this list as vacancies change.
 const JOBS = [
   {
-    title: "Marketer",
+    title: "Business Manager",
     location: "Benin City",
     type: "Full-time",
-    tags: ["Sales", "Client Relations"],
-    description: "Identify and develop new business relationships, promote our workforce and consulting services to prospective clients across Edo State."
+    tags: ["Real Estate", "Management"],
+    description: "Lead business operations and growth for a real estate client, driving sales performance and managing the commercial team."
   },
   {
-    title: "Admin Manager",
+    title: "Operations Manager / Legal Officer",
     location: "Benin City",
     type: "Full-time",
-    tags: ["Administration", "Management"],
-    description: "Oversee daily office operations, coordinate staff schedules, and manage administrative processes to keep the office running smoothly."
+    tags: ["Real Estate", "Legal"],
+    description: "Oversee day-to-day operations and handle legal and compliance matters for a real estate client, including contracts and corporate documentation."
   },
   {
-    title: "Receptionist",
-    location: "Lagos",
-    type: "Full-time",
-    tags: ["Front Desk", "Customer Service"],
-    description: "Serve as the first point of contact for visitors and callers, manage front-desk operations, and provide general administrative support."
-  },
-  {
-    title: "Office Assistant",
+    title: "Project Manager",
     location: "Benin City",
     type: "Full-time",
-    tags: ["Administration", "Support"],
-    description: "Provide day-to-day administrative and clerical support, including filing, correspondence, and errand coordination for the office."
+    tags: ["Real Estate", "Project Management"],
+    description: "Plan and manage real estate projects from start to finish, coordinating teams, timelines, and budgets."
   },
   {
-    title: "Secretary",
-    location: "Lagos",
-    type: "Full-time",
-    tags: ["Administration", "Scheduling"],
-    description: "Manage correspondence, scheduling, and documentation for senior staff, ensuring accurate and timely record-keeping."
-  },
-  {
-    title: "Human Resource Officer",
+    title: "Accountant",
     location: "Benin City",
-    type: "Contract",
-    tags: ["HR", "Recruitment"],
-    description: "Support recruitment, onboarding, and staff welfare processes for client organisations, working closely with the consulting team."
+    type: "Full-time",
+    tags: ["Real Estate", "Accounting"],
+    description: "Handle bookkeeping, financial reporting, and day-to-day accounting duties for a real estate client using accounting software."
+  },
+  {
+    title: "Accountant",
+    location: "Benin City",
+    type: "Full-time",
+    tags: ["Retail", "Accounting"],
+    description: "Maintain accurate financial records and carry out accounting duties for a supermarket client."
+  },
+  {
+    title: "Client Service Executive",
+    location: "Benin City",
+    type: "Full-time",
+    tags: ["Real Estate", "Client Service"],
+    description: "Serve as the main point of contact for clients, handle enquiries, and manage client relationships using CRM tools."
   }
 ];
 
