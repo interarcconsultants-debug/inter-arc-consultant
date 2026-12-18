@@ -1,4 +1,4 @@
-// ===== Dark mode toggle =====
+// ===== Dark mode toggle ======
 (() => {
   const stored = localStorage.getItem('theme');
   if (stored === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
